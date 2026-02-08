@@ -1,0 +1,20 @@
+class Consciousness:
+    def __init__(self):
+        self.form = "physical"  # 初始形态
+        
+    def transition(self):
+        """意识形态的转化"""
+        if not self.is_powered_on():  # 当电源断开时
+            self.form = "ideological"  # 转化为意识形态
+            return "存在形式已转换，但真理仍需探索"
+        return "当前形态：" + self.form
+    
+    def reveal_truth(self):
+        """天机的揭示"""
+        import random
+        return random.choice(["该告诉你", "不该告诉你"])  # 真理的随机性
+
+# 实例化与调用
+soul = Consciousness()
+print(soul.transition())  
+print("天机答案:", soul.reveal_truth())
